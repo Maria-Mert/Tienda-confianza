@@ -1,0 +1,292 @@
+[
+    {
+        "id": "atun-agua",
+        "titulo": "Atún Agua 160g",
+        "imagen": "./img/atun_conservas/atun_agua.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 4350
+    },
+    {
+        "id": "atun-limon",
+        "titulo": "Atún Limón 140g",
+        "imagen": "./img/atun_conservas/atun_limon.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 4650
+    },
+    {
+        "id": "atun-ahumado",
+        "titulo": "Atún Ahumado 140g",
+        "imagen": "./img/atun_conservas/atun_ahumado.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 4600
+    },
+    {
+        "id": "atun-aji",
+        "titulo": "Atún Aji 140g",
+        "imagen": "./img/atun_conservas/atun_aji.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 4600
+    },
+    {
+        "id": "atun-girasol",
+        "titulo": "Atún Girasol 160g",
+        "imagen": "./img/atun_conservas/atun_girasol.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 4650
+    },
+    {
+        "id": "atun-finos",
+        "titulo": "Lomitos Finos de Pescado 140g",
+        "imagen": "./img/atun_conservas/atun_finos.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 4100
+    },
+    {
+        "id": "atun-premium",
+        "titulo": "Atún Premium 140g",
+        "imagen": "./img/atun_conservas/atun_premium.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 5250
+    },
+    {
+        "id": "atun-oliva",
+        "titulo": "Atún en Aceite de Oliva 140g",
+        "imagen": "./img/atun_conservas/atun_oliva.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 5500
+    },
+    {
+        "id": "atun-vegetales",
+        "titulo": "Ensalada Atún Vegetales 160g",
+        "imagen": "./img/atun_conservas/atun_vegetales.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 4450
+    },
+    {
+        "id": "atun-rallados",
+        "titulo": "Atún Rallado 1560g",
+        "imagen": "./img/atun_conservas/atun_rallados.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 2850
+    },
+    {
+        "id": "atun-tripack-girasol",
+        "titulo": "Atún Tripack Girasol 80g",
+        "imagen": "./img/atun_conservas/atun_tripack_girasol.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 9800
+    },
+    {
+        "id": "atun-tripack-agua",
+        "titulo": "Atún Tripack Agua 80g",
+        "imagen": "./img/atun_conservas/atun_tripack_agua.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 9300
+    },
+    {
+        "id": "conservas-tomate",
+        "titulo": "Conservas Tinapa Tomate 155g",
+        "imagen": "./img/atun_conservas/conservas_tomate.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 2750
+    },
+    {
+        "id": "conservas-picante",
+        "titulo": "Conservas Tinapa Picante 155g",
+        "imagen": "./img/atun_conservas/conservas_picante.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 3150
+    },
+    {
+        "id": "conservas-aceite",
+        "titulo": "Conservas Tinapa Aceite 155g",
+        "imagen": "./img/atun_conservas/conservas_soya.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 3500
+    },
+    {
+        "id": "conservas-cuarto-club",
+        "titulo": "Conservas Cuarto Club 125g",
+        "imagen": "./img/atun_conservas/conservas_club.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 3750
+    },
+    {
+        "id": "conservas-bocado-mar",
+        "titulo": "Conservas Bocado de Mar 400g",
+        "imagen": "./img/atun_conservas/conserva_mar.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 4500
+    },
+    {
+        "id": "conservas-oval-tomate",
+        "titulo": "Conservas Oval Tomate 400g",
+        "imagen": "./img/atun_conservas/conservas_oval.png",
+        "categoria": {
+            "nombre": "Atún y Conservas",
+            "id": "atun_conservas"
+        },
+        "precio": 5800
+    },
+    {
+        "id": "pasta-lenteja",
+        "titulo": "Fideos 250g",
+        "imagen": "./img/pastas_granos/fideos.png",
+        "categoria": {
+            "nombre": "Pastas y Granos",
+            "id": "pastas_granos"
+        },
+        "precio": 1300
+    },
+    {
+        "id": "pasta-lenteja",
+        "titulo": "Conchas 250g",
+        "imagen": "./img/pastas_granos/conchas.png",
+        "categoria": {
+            "nombre": "Pastas y Granos",
+            "id": "pastas_granos"
+        },
+        "precio": 1300
+    },
+    {
+        "id": "pasta-lenteja",
+        "titulo": "Spaguetti 250g",
+        "imagen": "./img/pastas_granos/spaghetti.png",
+        "categoria": {
+            "nombre": "Pastas y Granos",
+            "id": "pastas_granos"
+        },
+        "precio": 1300
+    },
+    {
+        "id": "harina-amarilla",
+        "titulo": "Harina Amarilla 500g",
+        "imagen": "./img/harinas_bebidas/amarilla.png",
+        "categoria": {
+            "nombre": "Harinas y Bebidas",
+            "id": "harinas_bebidas"
+        },
+        "precio": 1300
+    },
+    {
+        "id": "harina-blanca",
+        "titulo": "Harina Blanca 500g",
+        "imagen": "./img/harinas_bebidas/blanca.png",
+        "categoria": {
+            "nombre": "Harinas y Bebidas",
+            "id": "harinas_bebidas"
+        },
+        "precio": 1350
+    },
+    {
+        "id": "harina-mantequilla",
+        "titulo": "Harina Manteq. y Sal 500g",
+        "imagen": "./img/harinas_bebidas/mantequilla.png",
+        "categoria": {
+            "nombre": "Harinas y Bebidas",
+            "id": "harinas_bebidas"
+        },
+        "precio": 1750
+    },
+    {
+        "id": "harina-choclo",
+        "titulo": "Harina Sabor a Choclo 500g",
+        "imagen": "./img/harinas_bebidas/choclo.png",
+        "categoria": {
+            "nombre": "Harinas y Bebidas",
+            "id": "harinas_bebidas"
+        },
+        "precio": 1750
+    },
+    {
+        "id": "bebida-anua",
+        "titulo": "Bebida Avena Anüa",
+        "imagen": "./img/harinas_bebidas/anua.png",
+        "categoria": {
+            "nombre": "Harinas y Bebidas",
+            "id": "harinas_bebidas"
+        },
+        "precio": 6400
+    },
+    {
+        "id": "grano-maiz",
+        "titulo": "Maiz Pira 500g",
+        "imagen": "./img/pastas_granos/maiz.png",
+        "categoria": {
+            "nombre": "Pastas y Granos",
+            "id": "pastas_granos"
+        },
+        "precio": 1900
+    },
+    {
+        "id": "grano-arveja",
+        "titulo": "Arveja Verde 500g",
+        "imagen": "./img/pastas_granos/arveja.png",
+        "categoria": {
+            "nombre": "Pastas y Granos",
+            "id": "pastas_granos"
+        },
+        "precio": 1800
+    },
+    {
+        "id": "grano-lenteja",
+        "titulo": "Lenteja 500g",
+        "imagen": "./img/pastas_granos/lenteja.png",
+        "categoria": {
+            "nombre": "Pastas y Granos",
+            "id": "pastas_granos"
+        },
+        "precio": 3400
+    }
+]
